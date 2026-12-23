@@ -20,41 +20,6 @@ The report reads the industry through three lenses:
 
 Active and defunct airlines can be switched on every page. The report runs from P00 to P15, and P00 is the index.
 
-## dashboard photos
-
-![P00 Home](dashboard photos/P00.png)
-
-*P00 Home: the three lenses, the headline counts and the route into every page.*
-
-![P01 Executive Summary](dashboard photos/P01.png)
-
-*P01 Executive Summary: 12 global KPIs, lens coverage by data source, and reviews and average rating by year.*
-
-![P03 Network Overview](dashboard photos/P03.png)
-
-*P03 Network Overview: airline ranking by routes, distance bands and a bubble map of home countries.*
-
-![P11 Traveller and Cabin](dashboard photos/P11.png)
-
-*P11 Traveller and Cabin: satisfaction by traveller type, reviewer geography, seasonality and rating distribution by cabin class.*
-
-![P13 Safety Deep Dive](dashboard photos/P13.png)
-
-*P13 Safety Deep Dive: event type by period, event mix for active and defunct airlines, airline age at the event and a decomposition tree down to the airline.*
-
-![P07 Airline Scorecard](dashboard photos/P07.png)
-
-*P07 Airline Scorecard: all three lenses in one row per airline, and rating against accident rate in four quadrants.*
-
-![P14 Risk vs Reputation](dashboard photos/P14.png)
-
-*P14 Risk vs Reputation: what the health score is made of, routes against rating with accidents as bubble size, and the ranked scorecard.*
-
-![P15 Data Quality and Documentation](dashboard photos/P15.png)
-
-*P15 Data Quality and Documentation: the nine validation checks, review matching, imputation rates and the decision log.*
-
-The `dashboard photos/` folder also holds P02, P04, P05, P06, P10 and P12. P08 is a drill-through page and P09 is the airport explorer, so neither has a standalone screenshot here.
 
 ## Key findings
 
